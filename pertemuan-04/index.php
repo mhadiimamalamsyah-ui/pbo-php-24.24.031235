@@ -30,9 +30,3 @@ echo "\n";
 
 // Bukti readonly: baris di bawah ini kalau dibuka komentarnya akan Error
 // $m1->nim = '999999';
-
-try {
-    $m1->nim = '999999';
-} catch (Error $e) {
-    echo 'Error readonly: ' . $e->getMessage() . "\n";
-}
